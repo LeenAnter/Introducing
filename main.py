@@ -1,1 +1,1 @@
-# Updated main
+print('Hello, world')
